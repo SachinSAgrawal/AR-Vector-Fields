@@ -1,5 +1,7 @@
 # Vector Fields
 
+[![Download on the App Store](appstore.svg)](https://apps.apple.com/us/app/vector-fields/id6811382894)
+
 ![screenshot1](screenshot1.png)
 ![screenshot2](screenshot2.png)
 
@@ -12,7 +14,7 @@ This is heavily based on this cool [Desmos 3D graph](https://www.desmos.com/3d/l
 ## Usage
 When the app is launched, there will be a popup asking you to input a vector field. Enter one in the text box in the top center of the app. As long as it is valid, it will be graphed. You should receive a warning popup if that is not the case. Please enter the vector field as one string, with each of the three components separated by commas, then hit `Done`. Each component can be a function of `x`, `y`, `z`, or even constant. <br>
 The length of each arrow corresponds to the magnitude of the vector at that point, and the relative lengths of all arrows can be adjusted using the associated slider. The thickness of the arrows can also be adjusted the slider below the aforementioned one. <br>
-Other things to note are that people occlusion is enabled, and the world origin (and therefore the grid origin) has the ability to be moved to the location of an ArUco marker. Currently, only the `6x6_1000-0` marker can be used, but look at `AddMarkers.md` to see how to add more. As soon as the marker is detected, the grid and any vectors present will move.
+Other things to note are that people occlusion is enabled on supported devices, and the world origin (and therefore the grid origin) has the ability to be moved to the location of an ArUco marker. Currently, only the `6x6_1000-0` marker can be used, but look at `AddMarkers.md` to see how to add more. As soon as the marker is detected, the grid and any vectors present will move.
 
 ## Syntax
 Expressions are parsed by `ExpressionEvaluator.swift`, so what you type is ordinary math rather than pseudo-Swift.
@@ -62,7 +64,7 @@ Hopefully this goes without saying, but you need Xcode, which is only available 
 
 #### Notes
 You can run this app on the Xcode simulator or connect a physical device. <br>
-The device must be either an iPhone or iPad running iOS 26.0 or newer. <br>
+The device must be either an iPhone or iPad running iOS 17.0 or newer. <br>
 If using a simulator, you can only view the vector field along the x-axis.
 
 ## SDKs
@@ -79,6 +81,7 @@ I have not tested this app super rigorously, so I would not be surprised if ther
 - [x] Trigonometric functions are not supported because they are forbidden from `NSExpression`. Partially fixed by replacing only `sin` and `cos` with the first 10 terms of their [Taylor Series](https://en.wikipedia.org/wiki/Taylor_series#Trigonometric_functions), as suggested by my amazing math teacher. This is sometimes a little bit finicky. Fully fixed by the new parser, which calls the real `sin` and `cos` along with everything else in the table above.
 - [x] The Taylor series gave wrong answers rather than approximate ones, because `^` in `NSExpression` is bitwise XOR and not exponentiation, so every `x^n` term was silently garbage. `sin(1)` came back as `-1` instead of `0.841`. Two of the factorial denominators were also mistyped. All moot now that the series are gone.
 - [x] Arrows pointed in the wrong direction. The direction was measured from the sample point `(x, y, z)` while the arrow was drawn at `(x/2, y/2, z/2)`, so every non-constant field was skewed toward the origin.
+- [x] Several failure paths ended in a crash or an unexplained black screen, since a missing `AR Resources` group hit a `fatalError` and the camera and session delegate stubs were empty. Each one now explains itself in a popup instead.
 
 ## Change Log
 * v1.0 - initial release
@@ -89,6 +92,8 @@ I have not tested this app super rigorously, so I would not be surprised if ther
 * v1.5 - support iOS 18 icons
 * v1.6 - add sliders & Liquid Glass
 * v1.7 - new expression parser
+* v1.8 - better session handling
+* v1.9 - add easter egg
 
 ## To-Do List
 - [x] Add ability to change world origin
