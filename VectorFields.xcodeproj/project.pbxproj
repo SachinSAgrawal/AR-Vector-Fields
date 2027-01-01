@@ -23,8 +23,7 @@
 		03066B542BE27EC60033910C /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		03066B562BE27EC70033910C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		030958462C22170300610009 /* AddMarkers.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = AddMarkers.md; sourceTree = "<group>"; };
-		031816772BF105D400D87BC1 /* screenshot1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = screenshot1.png; sourceTree = "<group>"; };
-		031816782BF105D400D87BC1 /* screenshot2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = screenshot2.png; sourceTree = "<group>"; };
+		031816772BF105D400D87BC1 /* screenshots.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = screenshots.png; sourceTree = "<group>"; };
 		034281FE2BE2FFBF00C7379C /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		03571B012BE3C3720064DAF1 /* README.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		03571B022BE3C3720064DAF1 /* LICENSE.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = LICENSE.txt; sourceTree = "<group>"; };
@@ -50,8 +49,7 @@
 				03571B022BE3C3720064DAF1 /* LICENSE.txt */,
 				03571B012BE3C3720064DAF1 /* README.md */,
 				030958462C22170300610009 /* AddMarkers.md */,
-				031816772BF105D400D87BC1 /* screenshot1.png */,
-				031816782BF105D400D87BC1 /* screenshot2.png */,
+				031816772BF105D400D87BC1 /* screenshots.png */,
 				03066B4C2BE27EC60033910C /* VectorFields */,
 				03066B4B2BE27EC60033910C /* Products */,
 			);

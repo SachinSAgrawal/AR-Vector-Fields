@@ -2,8 +2,7 @@
 
 [![Download on the App Store](appstore.svg)](https://apps.apple.com/us/app/vector-fields/id6811382894)
 
-![screenshot1](screenshot1.png)
-![screenshot2](screenshot2.png)
+![Vector Fields](screenshots.png)
 
 ## About
 Simply enter a vector field to view it in Augmented Reality. I created this app for the final project of my Multivariable Calculus class since I had been working with AR for a project completely unrelated to school where some of the basic parts like the arrows themselves could be reused, and I figured something like this could be fun, especially since the project guidelines allowed us to do pretty much anything as long as some calculus was involved.
